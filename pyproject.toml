@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xkit"
+version = "0.2.0"
+description = "Reusable async X (Twitter) toolkit: cookie/2FA login, auto-ct0, OAuth 2.0 & 1.0a app authorization, like/repost/post/follow actions, and search."
+readme = "README.md"
+keywords = ["twitter", "x-twitter", "asyncio", "twitter-search", "twscrape", "oauth", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: AsyncIO",
+    "Topic :: Internet :: WWW/HTTP",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "curl-cffi>=0.9.0",
+    "beautifulsoup4>=4.12.0",
+    "twscrape>=0.17.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[project.scripts]
+xkit = "xkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["xkit*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

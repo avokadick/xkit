@@ -1,0 +1,22 @@
+# xkit
+
+> Async Python 3.10+ X (Twitter) client and JSON CLI for tweet search, user timelines, session checks, OAuth integration and verified follow actions. Unofficial. Install from a local checkout with python -m pip install .
+
+## Start here
+
+- [Quickstart and recipes](README.md)
+- [Credential handling and limitations](SECURITY.md)
+- [Agent integration skill](.agents/skills/xkit/SKILL.md)
+- [Contributor instructions](AGENTS.md)
+
+## API
+
+- [Public exports](xkit/__init__.py)
+- [XClient async facade](xkit/client.py)
+- [Search and result schema](xkit/search.py)
+- [Account parsing](xkit/account.py)
+- [Session checks](xkit/auth.py)
+- [OAuth](xkit/oauth.py)
+- [Actions and verification](xkit/actions.py)
+- [Exceptions](xkit/errors.py)
+- [Command line](xkit/cli.py)

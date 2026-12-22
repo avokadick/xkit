@@ -1,0 +1,2 @@
+include AGENTS.md SECURITY.md llms.txt
+include .agents/skills/xkit/SKILL.md
